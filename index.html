@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أواني — أدوات منزلية وأدوات مطبخ | نزلة البطران، الهرم</title>
+<meta name="description" content="أواني منزلية وأدوات مطبخ في 93 الهرم، نزلة البطران، الجيزة. نسخة مقترحة لموقع المحل.">
+<style>
+:root{
+  --steel:#4A5560;--deep:#333C45;--white:#FAFAF7;--copper:#B06A3B;
+  --line:#E1E3E1;--ink:#20242A;--r:6px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","Geeza Pro","Arial",sans-serif;
+  background:var(--white);color:var(--ink);line-height:1.9;font-size:17px;
+}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+
+/* شريط النسخة المقترحة */
+.strip{background:var(--ink);color:#D9DCDD;font-size:13px;text-align:center;padding:6px 14px;line-height:1.7}
+
+/* الهيدر */
+header{background:var(--steel);color:#fff;border-bottom:3px solid var(--deep)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:14px}
+.name{font-size:28px;font-weight:800;line-height:1.4}
+.area{font-size:13px;color:#D3D8DC;line-height:1.7}
+.head-call{font-size:14px;text-decoration:none;color:#fff;border:1px solid #7A8590;border-radius:var(--r);padding:6px 12px;white-space:nowrap}
+.head-call:hover{background:var(--deep)}
+
+/* الهيرو */
+.hero{padding:44px 0 40px;border-bottom:1px solid var(--line)}
+.kicker{font-size:14px;color:var(--steel);font-weight:600;display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:28px;height:2px;background:var(--copper)}
+.hero h1{font-size:27px;line-height:1.75;font-weight:800;margin:12px 0 26px;max-width:640px;color:var(--deep)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  background:var(--copper);color:#fff;text-decoration:none;font-weight:700;
+  border-radius:var(--r);padding:15px 24px;font-size:18px;min-height:56px;
+}
+.btn:hover{background:#9A5B31}
+.btn svg{width:22px;height:22px;flex:none}
+.hero .btn{width:100%}
+.hero-note{font-size:14px;color:var(--steel);margin-top:12px}
+
+/* الأقسام */
+section{padding:44px 0}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:22px}
+.sec-head h2{font-size:22px;font-weight:800;color:var(--deep)}
+.sec-head .rule{flex:1;height:1px;background:var(--line);position:relative}
+.sec-head .rule::after{content:"";position:absolute;right:0;top:-1px;width:36px;height:3px;background:var(--copper)}
+
+/* الكروت — زي رفوف المحل */
+.grid{display:grid;grid-template-columns:1fr;gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.shelf{font-size:12px;color:var(--steel);border-bottom:1px solid var(--line);padding:6px 14px;display:flex;justify-content:space-between;background:var(--white)}
+.ph{
+  margin:14px;border:1px dashed #AEB5BB;border-radius:var(--r);background:var(--white);
+  aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:10px;text-align:center;padding:16px;color:var(--steel);font-size:14px;line-height:1.8
+}
+.ph svg{width:38px;height:38px}
+.card-body{padding:2px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:20px;font-weight:800;color:var(--deep)}
+.card p{color:#454D55;font-size:16px}
+.ask{
+  margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;
+  font-size:15px;font-weight:700;color:var(--copper);text-decoration:none;
+  border-bottom:1px solid var(--copper);padding:6px 0 2px
+}
+.ask:hover{color:#8A512A;border-color:#8A512A}
+
+/* الزيارة والتواصل */
+.visit{display:grid;grid-template-columns:1fr;gap:18px}
+.block{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.block h3{font-size:15px;color:var(--steel);font-weight:600;margin-bottom:6px}
+.addr{font-size:21px;font-weight:800;color:var(--deep);line-height:1.8}
+.map-link{display:inline-block;margin-top:14px;font-weight:700;color:var(--deep);text-decoration:none;border:1px solid var(--steel);border-radius:var(--r);padding:9px 16px}
+.map-link:hover{background:var(--steel);color:#fff}
+.rows{list-style:none}
+.rows li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.rows li:last-child{border-bottom:0}
+.rows .k{color:var(--steel);font-size:15px}
+.rows a{font-weight:700;text-decoration:none;color:var(--deep);font-size:18px}
+.rows a:hover{color:var(--copper)}
+
+/* سطر قبل الفوتر */
+.note{border-top:1px solid var(--line);padding:22px 0;font-size:15px;color:var(--steel);text-align:center}
+footer{background:var(--deep);color:#C9CED3;font-size:14px;padding:18px 0;text-align:center;line-height:1.8}
+
+@media (min-width:700px){
+  .hero{padding:64px 0 56px}
+  .hero h1{font-size:34px}
+  .hero .btn{width:auto;padding:16px 34px}
+  .grid{grid-template-columns:1fr 1fr;gap:24px}
+  .visit{grid-template-columns:1.2fr 1fr;gap:24px}
+  .name{font-size:32px}
+  section{padding:60px 0}
+}
+</style>
+</head>
+<body>
+
+<div class="strip">نسخة مقترحة من حمزة أحمد — تصميم تجريبي وليس الموقع الرسمي</div>
+
+<header>
+  <div class="wrap">
+    <div>
+      <div class="name">أواني</div>
+      <div class="area">أدوات منزلية وأدوات مطبخ · نزلة البطران، الهرم — الجيزة</div>
+    </div>
+    <a class="head-call" href="tel:+201125522335">اتصل بينا</a>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div class="kicker">أدوات منزلية وأدوات مطبخ</div>
+      <h1>محل أواني وأدوات مطبخ في شارع الهرم بنزلة البطران، ابعتلنا على واتساب واسأل عن اللي محتاجه قبل ما تيجي.</h1>
+      <a class="btn" href="https://wa.me/201125522335?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B1%D8%AD%D8%A9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5z"/><path d="M9 9.5c.5 2 2 3.6 4 4.3l1.2-1.1 1.8.8-.4 1.6c-3.2 0-6.6-3-6.9-6.5l1.6-.4.8 1.8z"/></svg>
+        كلمنا على واتساب
+      </a>
+      <div class="hero-note">واتساب: <span class="ltr">011 2552 2335</span></div>
+    </div>
+  </div>
+
+  <section id="offer">
+    <div class="wrap">
+      <div class="sec-head"><h2>اللي بنقدمه</h2><span class="rule"></span></div>
+      <div class="grid">
+
+        <article class="card">
+          <div class="shelf"><span>رف ١</span><span>أواني منزلية</span></div>
+          <div class="ph" role="img" aria-label="مكان صورة">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 20h32v12a8 8 0 0 1-8 8H16a8 8 0 0 1-8-8z"/><path d="M4 22h4M40 22h4M18 20v-3a6 6 0 0 1 12 0v3"/></svg>
+            <span>مكان صورة — تُضاف صوركم عند إرسالها</span>
+          </div>
+          <div class="card-body">
+            <h3>أواني منزلية</h3>
+            <p>أواني للبيت والاستعمال اليومي، والمتاح بيتغير، فاسأل قبل ما تيجي.</p>
+            <a class="ask" href="https://wa.me/201125522335?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%81%D9%8A%20%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%A3%D9%88%D8%A7%D9%86%D9%8A%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9">اسأل عن المتاح ←</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="shelf"><span>رف ٢</span><span>أدوات مطبخ</span></div>
+          <div class="ph" role="img" aria-label="مكان صورة">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6v14a4 4 0 0 0 4 4v18M10 6v10M18 6v10"/><path d="M34 42V6c-4 2-6 8-6 14v6h6"/></svg>
+            <span>مكان صورة — تُضاف صوركم عند إرسالها</span>
+          </div>
+          <div class="card-body">
+            <h3>أدوات مطبخ</h3>
+            <p>أدوات الشغل اليومي في المطبخ، ابعت اللي بتدور عليه ونرد عليك.</p>
+            <a class="ask" href="https://wa.me/201125522335?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%81%D9%8A%20%D9%82%D8%B3%D9%85%20%D8%A3%D8%AF%D9%88%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%B7%D8%A8%D8%AE">اسأل عن المتاح ←</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="sec-head"><h2>زيارة المحل</h2><span class="rule"></span></div>
+      <div class="visit">
+        <div class="block">
+          <h3>العنوان</h3>
+          <div class="addr">93 الهرم، نزلة البطران، الجيزة</div>
+          <a class="map-link" href="https://maps.google.com/?q=نزلة+البطران+الهرم+الجيزة" target="_blank" rel="noopener">افتح الموقع على الخريطة</a>
+        </div>
+        <div class="block">
+          <h3>التواصل</h3>
+          <ul class="rows">
+            <li><span class="k">واتساب</span><a class="ltr" href="https://wa.me/201125522335?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B1%D8%AD%D8%A9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84">011 2552 2335</a></li>
+            <li><span class="k">تليفون</span><a class="ltr" href="tel:+201125522335">011 2552 2335</a></li>
+            <li><span class="k">العنوان</span><span>93 الهرم، نزلة البطران، الجيزة</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="note">
+    <div class="wrap">الصفحة دي معمولة عشان تشوفوا شكل موقع لمحلكم، والصور والأسعار بتتضاف لما تبعتوها.</div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">أواني — 93 الهرم، نزلة البطران، الجيزة. نسخة تجريبية من حمزة أحمد.</div>
+</footer>
+
+</body>
+</html>
